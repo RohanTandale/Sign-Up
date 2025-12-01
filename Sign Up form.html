@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Signup</title>
+<link rel="stylesheet" href="SignUp.CSS">
+</head>
+<body>
+
+<div class="container">
+    <h1>Signup</h1>
+
+    <form id="signupForm">
+
+        <!-- Full Name -->
+        <label for="name">Full Name</label>
+        <input type="text" id="name" required>
+
+        <!-- Email -->
+        <label for="email">Email</label>
+        <input type="email" id="email">
+        <div class="error" id="emailError">Please enter a valid email.</div>
+
+        <!-- Password -->
+        <label for="password">Password</label>
+        <input type="password" id="password">
+        <div class="error" id="passwordError">Password must be at least 6 characters.</div>
+
+        <!-- Confirm Password -->
+        <label for="confirmPassword">Confirm Password</label>
+        <input type="password" id="confirmPassword">
+        <div class="error" id="confirmError">Passwords do not match.</div>
+
+        <!-- Date -->
+        <label for="dob">dd-mm-yyyy</label>
+        <input type="text" id="dob" placeholder="dd-mm-yyyy">
+
+        <!-- Radio -->
+      <div class="radio-group">
+        <input type="radio" name="role">
+           <label> Student</label>
+           <input type="radio" name="role">
+    <label> Employee</label>
+</div>
+
+        <!-- Checkbox -->
+        <div class="checkbox-group" style="width: 200px; height:50px;">
+            <input type="checkbox" id="agree">
+            <label for="agree">I agree to the terms &amp; conditions</label>
+        </div>
+
+    
+        <!-- Button -->
+        <button type="submit">Signup</button>
+
+        <div class="success" id="successMsg">Signup successful!</div>
+
+    </form>
+</div>
+
+
+</body>
+</html>
